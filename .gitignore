@@ -1,0 +1,29 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Editor / tooling ----
+/.vscode
+/.claude
+.DS_Store
+
+# ---- Data (large / generated) ----
+# Keep the folders (.gitkeep) but ignore their contents
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+# Small generated reference handshapes — kept so the app runs without retraining.
+# Comment out the next line if you'd rather not track it:
+!data/processed/reference_landmarks.json
+
+# ---- Trained / downloaded models (large binaries) ----
+models/*
+!models/.gitkeep
+
+# ---- Runtime database ----
+*.db
